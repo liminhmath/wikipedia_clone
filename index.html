@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+    <title>Craigslist - Wikipedia</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: sans-serif;
+        background-color: white;
+        padding: 0 20px;
+      }
+      .content {
+       max-width: 1500px; 
+        width: 100%;
+        margin: 0 auto;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        height: 56px;
+        padding: 0 20px;
+        background: white;
+      }
+      .menu-icon {
+        font-size: 24px;
+        cursor: pointer;
+        margin-right: 20px;
+        user-select: none;
+        background: none;
+        border: none;
+        padding: 0;
+        font-family: inherit;
+      }
+      .logo {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-right: 25px;
+        user-select: none;
+      }
+      .logo-top {
+        font-weight: bold;
+        font-size: 24px;
+        letter-spacing: 1px;
+        position: relative;
+        display: inline-block;
+        font-family: sans-serif, serif;
+      }
+      .logo-top img {
+        height: 32px;
+        vertical-align: middle;
+      }
+      .logo-top .badge-25 {
+        position: absolute;
+        top: -8px;
+        right: -30px;
+        background: #3366cc;
+        color: white;
+        font-size: 12px;
+        font-weight: normal;
+        border-radius: 0 0 6px 6px;
+        padding: 1px 8px;
+        user-select: none;
+      }
+      .tagline {
+        font-size: 11px;
+        color: #555;
+        font-family: Arial, sans-serif;
+        margin-top: 2px;
+      }
+      .search-bar {
+        flex-grow: 1;
+      }
+      .search-bar form {
+        display: flex;
+        height: 32px;
+        width: 500px;
+      }
+      .search-bar input[type="search"] {
+        flex-grow: 1;
+        padding: 5px 10px;
+        font-size: 14px;
+        border: 1px solid #a2a9b1;
+        border-radius: 0 0 0 3px;
+        outline: none;
+      }
+      .search-bar button {
+        background: #f8f9fa;
+        border: 1px solid #a2a9b1;
+        border-left: none;
+        font-weight: bold;
+        cursor: pointer;
+        padding: 0 15px;
+        border-radius: 0 3px 3px 0;
+        font-size: 14px;
+      }
+      .nav-links {
+        margin-left: 20px;
+        font-size: 14px;
+        user-select: none;
+      }
+      .nav-links a {
+        color: #0645ad;
+        text-decoration: none;
+        margin-left: 20px;
+      }
+      .nav-links a:hover {
+        text-decoration: underline;
+      }
+      .left-bar {
+        width: 15%;
+        text-align: center;
+        vertical-align: top;
+      }
+      .Main-Content{
+        max-width:1200px; 
+        margin:0 auto;
+        vertical-align: top;
+      }
+      .Title{
+        font-size: 125%;
+        font-weight: bold;
+        text-align: center;
+        margin: 0 auto;
+      }
+      .right_bar table{
+        vertical-align: top;
+      }
+      details summary {
+        cursor: pointer;
+        font-weight: normal;
+        color: #0645ad;
+        list-style: none;
+      }
+
+      details summary::-webkit-details-marker {
+        display: none;
+      }
+
+      details summary::before {
+        content: "▶ ";
+        font-size: 12px;
+      }
+
+      details[open] summary::before {
+        content: "▼ ";
+      }
+
+      .submenu {
+        padding-left: 20px;
+        margin-top: 5px;
+      }
+
+      .submenu div {
+        margin: 5px 0;
+      }
+      .full-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .blue-radio {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 18px;
+        height: 18px;
+        border: 1px solid #a2a9b1;
+        border-radius: 50%;
+        outline: none;
+        position: relative; 
+        vertical-align: middle;
+        margin-right: 12px;
+        cursor: pointer;
+        background-color: white;
+      }
+      .blue-radio:checked {
+        border: 5px solid #3366cc;
+      }
+      .radio-label {
+        display: flex;
+        align-items: center;
+        padding: 8px 15px;
+        cursor: pointer;
+        color: #202122;
+      }
+      .section-title {
+        padding: 10px 15px 5px 15px;
+        color: #54595d;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="content" style="max-width:1400px; margin:0 auto;">
+      <header>
+        <button class="menu-icon" aria-label="Menu">&#9776;</button>
+
+        <div class="logo">
+          <div class="logo-top">
+            <img src="img/one.png" alt="Wikipedia Logo">
+          </div>
+          <div class="tagline">25 years of the free encyclopedia</div>
+        </div>
+
+        <div class="search-bar">
+          <form>
+            <input
+              type="search"
+              placeholder="Search Wikipedia"
+              aria-label="Search Wikipedia"
+            >
+            <button type="submit">Search</button>
+          </form>
+        </div>
+
+        <nav class="nav-links" aria-label="User navigation">
+          <a href="#">Donate</a>
+          <a href="#">Create account</a>
+          <a href="#">Log in</a>
+        </nav>
+      </header>
+
+      <table class="full-table">
+        <tr>
+          <!-- left-bar -->
+          <td class="left-bar" style="vertical-align: top;">
+            <table
+              style="
+                font-family: Arial, sans-serif;
+                font-size: 14px;
+                background: white;
+                width: 90%;
+              "
+            >
+              <tr>
+                <td style="font-weight: bold; font-size: 16px">
+                  Contents
+                  <span
+                    style="
+                      float: right;
+                      font-size: 12px;
+                      background: #eaecf0;
+                      padding: 2px 6px;
+                    "
+                    >hide</span
+                  >
+                </td>
+              </tr>
+
+              <tr>
+                <td><hr></td>
+              </tr>
+              <tr>
+                <td><b>(Top)</b></td>
+              </tr>
+
+              <tr>
+                <td>
+                  <a href="#history" style="color: #0645ad; text-decoration: none"
+                    >History</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <details open>
+                    <summary>Operations</summary>
+                    <div class="submenu">
+                      <div><a href="#financials">Financials and ownership</a></div>
+                      <div><a href="#content-policies">Content policies</a></div>
+                      <div><a href="#app">App</a></div>
+                    </div>
+                  </details>
+                </td>
+              </tr>
+              <!-- Site characteristics -->
+              <tr>
+                <td>
+                  <details open>
+                    <summary>Site characteristics</summary>
+                    <div class="submenu">
+                      <div><a href="#personals">Personals</a></div>
+                      <div><a href="#adult-services">Adult services controversy</a></div>
+                      <div><a href="#flagging">Flagging</a></div>
+                      <div><a href="#bartering">Bartering</a></div>
+                      <div><a href="#criticism">Criticism</a></div>
+                      <div><a href="#nonprofit">Nonprofit foundation</a></div>
+                    </div>
+                  </details>
+                </td>
+              </tr>
+              <!-- In popular culture -->
+              <tr>
+                <td>
+                  <details open>
+                    <summary>In popular culture</summary>
+                    <div class="submenu">
+                      <div><a href="#films">Films</a></div>
+                      <div><a href="#television">Television</a></div>
+                      <div><a href="#theatre">Theatre</a></div>
+                      <div><a href="#media">Media</a></div>
+                    </div>
+                  </details>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding-left: 20px">
+                  <a href="#see-also" style="color: #0645ad; text-decoration: none"
+                    >See also</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td style="padding-left: 20px">
+                  <a href="#references" style="color: #0645ad; text-decoration: none"
+                    >References</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td style="padding-left: 20px">
+                  <a href="#further-reading" style="color: #0645ad; text-decoration: none"
+                    >Further reading</a
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td style="padding-left: 20px">
+                  <a href="#external-links" style="color: #0645ad; text-decoration: none"
+                    >External links</a
+                  >
+                </td>
+              </tr>
+            </table>
+          </td>
+          <!-- //left-bar -->
+          <!-- Main Content -->
+          <td
+            style="
+              width: 70%;
+              background: #ffffff;
+              vertical-align: top;
+            "
+          >
+            <div class="Main-Content">
+              <table style="width: 100%; border-collapse: collapse; vertical-align: top;">
+                <tr>
+                  <!-- left sidebar in Main Content  -->
+                  <td style="width: 70%; vertical-align:top;">
+                    <div
+                      style="
+                        border-bottom: 1px solid #a2a9b1;
+                        padding-bottom: 10px;
+                      "
+                    >
+                      <h1 style="margin: 0; font-weight: normal">Craigslist</h1>
+                    </div>
+                    <div
+                      style="
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        border-bottom: 1px solid #a2a9b1;
+                        padding: 10px 0;
+                      ">
+                      <div>
+                        <span style="margin-right: 15px; font-weight: bold"
+                          >Article</span
+                        >
+                        <a
+                          href="#"
+                          style="color: #0645ad; text-decoration: none"
+                          >Talk</a
+                        >
+                      </div>
+                      <div>
+                        <a
+                          href="#"
+                          style="
+                            border-bottom: 3px solid black;
+                            padding-bottom: 8px;
+                            color: black;
+                            margin-right: 15px;
+                            text-decoration: none;
+                          "
+                        >
+                          Read
+                        </a>
+
+                        <a
+                          href="#"
+                          style="
+                            margin-right: 15px;
+                            color: #0645ad;
+                            text-decoration: none;
+                          "
+                        >
+                          Edit
+                        </a>
+
+                        <a
+                          href="#"
+                          style="
+                            margin-right: 15px;
+                            color: #0645ad;
+                            text-decoration: none;
+                          "
+                        >
+                          View history
+                        </a>
+
+                        <span style="font-size: 14px">Tools ▼</span>
+                      </div>
+                    </div>
+
+                    <div>
+                      <table style="width: 100%;">
+                        <tr>
+                          <td style="padding: 10px 0">
+                          <div
+                            style="
+                              display: flex;
+                              align-items: center;
+                              justify-content: space-between;
+                            "
+                          >
+                            <p
+                              style="
+                                margin: 0;
+                                font-size: 13px;
+                                color: #54595d;
+                              "
+                            >
+                              From Wikipedia, the free encyclopedia
+                            </p>
+                            <div style="font-size: 12px; justify-content: flex-end; display: flex;">
+                              <i class="fa-solid fa-circle-check"></i>
+                              <span>Checked</span>
+                              <i
+                                class="fa-solid fa-lock"
+                                style="padding-left: 10px"
+                              ></i>
+                            </div>
+                          </div>
+                        </td>
+                        </tr>
+                      </table>
+                    </div>
+                    <table style="width: 100%;">
+                      <tr>
+                        <td style="vertical-align: top;">
+                           <p style="line-height: 1.6; margin: 0 0 15px 0">
+                          <strong>Craigslist</strong> (stylized as
+                          <strong>craigslist</strong>) is a privately held
+                          American company<sup>[5]</sup> operating a
+                          <a href="#" style="color: #0645ad"
+                            >classified advertisements</a
+                          >
+                          website with sections devoted to jobs, housing, for
+                          sale, items wanted, services,
+                          <a href="#" style="color: #0645ad"
+                            >community service</a
+                          >, <a href="#" style="color: #0645ad">gigs</a>,
+                          <a href="#" style="color: #0645ad">résumés</a>, and
+                          discussion forums.
+                        </p>
+                        <p style="line-height: 1.6; margin: 0 0 15px 0">
+                          <a href="#" style="color: #0645ad">Craig Newmark</a>
+                          began the service in 1995 as an email distribution
+                          list to friends, featuring local events in the
+                          <a href="#" style="color: #0645ad"
+                            >San Francisco Bay Area</a
+                          >. It became a web-based service in 1996 and expanded
+                          into other classified categories. It started expanding
+                          to other U.S. and Canadian cities in 2000. In 2023
+                          Craigslist listed seven hundred cities in 70 countries
+                          on its website and generated 560 million visits per
+                          month.<sup>[6]</sup> Despite such global presence, 90%
+                          of the website's visitors are from the USA.<sup
+                            >[7]</sup
+                          >
+                          Nevertheless, according to
+                          <a href="#" style="color:#0645ad; text-decoration: none;">Alexa</a>,
+                          Craigslist was the 19th most visited website in the
+                          United States in 2022 and #16 in the World in
+                          2023.<sup>[8]</sup>
+                        </p>
+                        <!-- History -->
+                      <h2 id="history" style="font-size: 20px; border-bottom: 1px solid #a2a9b1; padding-bottom: 5px; margin: 30px 0 15px 0; font-weight: normal; font-family: sans-serif;">
+                        <strong>History</strong>
+                        <span style="font-size: 14px; font-weight: normal; color: #54595d; margin-left: 5px;">
+                            [<a href="#" style="color: #0645ad; text-decoration: none;">edit</a>]
+                        </span>
+                      </h2>
+                       <!-- table img -->
+                    
+                                
+                                <div style="float: left; margin: 0 1.4em 0.5em 0; background-color: #f8f9fa; border: 1px solid #a2a9b1; padding: 3px; width: 280px;">
+                                    <img src="img/second.jpg" alt="Craig Newmark" style="width: 100%; height: auto; display: block;">
+                                    <div style="padding: 5px; font-size: 13px; line-height: 1.4;">
+                                        <a href="#" style="color: #0645ad; text-decoration: none;">Craig Newmark</a>, the founder of Craigslist, in 2006
+                                    </div>
+                                </div>
+
+                                <p style="margin-top: 0;">
+                                    Having observed people helping one another in friendly, social, and trusting communal ways on the Internet via 
+                                    <a href="#" style="color: #0645ad; text-decoration: none;">the WELL</a>, 
+                                    <a href="#" style="color: #0645ad; text-decoration: none;">MindVox</a> and 
+                                    <a href="#" style="color: #0645ad; text-decoration: none;">Usenet</a>, and feeling isolated as a relative newcomer to San Francisco, Craigslist founder 
+                                    <a href="#" style="color: #0645ad; text-decoration: none;">Craig Newmark</a> decided to create something similar for local events. 
+                                    In early 1995, he began an email distribution list to friends. Most of the early postings were submitted by Newmark and were notices of social events of interest to software and Internet developers living and working in the 
+                                    <a href="#" style="color: #0645ad; text-decoration: none;">San Francisco Bay Area</a>.
+                                </p>
+
+                                <p>
+                                    The number of subscribers and postings grew rapidly via manual advertising. There was no moderation and Newmark was surprised when people started using the mailing list for non-event postings. People trying to get technical positions filled found that the list was a good way to reach people with the skills they were looking for. This led to the addition of a jobs category. User demand for more categories caused the list of categories to grow. The initial technology encountered some limits, so by June 1995 <a href="#" style="color: #0645ad; text-decoration: none;">Majordomo</a> had been installed, and the mailing list "Craigslist" resumed operations. Community members started asking for a web interface. Newmark registered "craigslist.org", and the website went live in 1996.
+                                </p>
+                                <p>
+                              In the fall of 1998, the name "List Foundation" was introduced, and Craigslist started transitioning to the use of this name. In April 1999, when Newmark learned of other organizations called "List Foundation", the use of this name was dropped. Craigslist was incorporated as a private for-profit company in 1999.<sup>[9]</sup> Around the time of these events, Newmark realized the site was growing so fast that he could stop working as a software engineer and devote his full attention to running Craigslist. By April 2000, nine employees were working out of Newmark's San Francisco apartment.<sup>[12]</sup>
+                            </p>
+
+                            <p>
+                              In January 2000, current CEO <a href="#" style="color:#0645ad; text-decoration: none;">Jim Buckmaster</a> joined the company as lead programmer and <a href="#" style="color:#0645ad; text-decoration: none;">CTO</a>. Buckmaster contributed to the site's multi-city architecture, search engine, discussion forums, flagging system, self-posting process, homepage design, <a href="#" style="color:#0645ad; text-decoration: none;">personals</a> categories, and best-of-Craigslist feature. He was promoted to CEO in November 2000.<sup>[13]</sup>
+                            </p>
+                            
+                            <p>
+                              Some Craigslist sites cover large regions instead of individual metropolitan areas—for example, the <a href="#" style="color:#0645ad; text-decoration: none;">U.S. states</a> of <a href="#" style="color:#0645ad; text-decoration: none;">Delaware</a> and <a href="#" style="color:#0645ad; text-decoration: none;">Wyoming</a>, the <a href="#" style="color:#0645ad; text-decoration: none;">Colorado Western Slope</a>, the <a href="#" style="color:#0645ad; text-decoration: none;">California Gold Country</a>, and the <a href="#" style="color:#0645ad; text-decoration: none;">Upper Peninsula of Michigan</a>.<sup>[16]</sup> Craigslist sites for some large cities, such as <a href="#" style="color:#0645ad; text-decoration: none;">Los Angeles</a>, also include the ability for the user to focus on a specific area of a city (such as central Los Angeles).
+                            </p>
+                          
+                        </td>
+                           <!-- Main Content right sidebar -->
+                        <td
+                          style="width: 30%; vertical-align: top;">
+                        <div style="float: right; width: 350px; max-width: 100%; margin-left: 20px; margin-bottom: 20px; margin-top: 10px; box-sizing: border-box;">
+                        <p class="Title"> Craigslist Inc.</p>
+                          <table
+                            style="
+                              border: 1px solid #a2a9b1;
+                              width: 100%;
+                              background-color: #f8f9fa; 
+                              ">
+                            <tr>
+                                  <td
+                                    colspan="2"
+                                    style="text-align: center; padding: 15px"
+                                  >
+                                    <img
+                                      src="img/two.png"
+                                      alt="Craigslist logo"
+                                      style="width: 100%;"
+                                    >
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td
+                                    colspan="2"
+                                    style="
+                                      text-align: center;
+                                      font-size: 16px;
+                                      color: #060606;
+                                      padding: 5px 10px;
+                                    "
+                                  >
+                                    Logo used since 1995
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td colspan="2">
+                                    <img src="img/sex.png" alt="Craigslist screenshot" style="width: 100%;">
+                                    <p 
+                                    style="
+                                      text-align: center;
+                                      font-size: 16px;
+                                      color: #060606;
+                                      padding: 5px 10px;
+                                      margin: 0 auto;
+                                    ">Screenshot of the main page on January 26, 2008</p>
+                                  </td>
+                                </tr>
+                                <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Type of Business</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  <a href="#" style="color: #0645ad; text-decoration: none;">private</a> 
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Type of site</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  <a href="#" style="color: #0645ad; text-decoration: none;">Classifieds,</a>
+                                  <a href="#" style="color: #0645ad; text-decoration: none;">forums</a> 
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Available in</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  English,
+                                  French,
+                                  German,
+                                  Dutch,
+                                  Spanish, 
+                                  Italian, 
+                                  Portuguese  
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Founded</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  March 1, 1995; 30 years ago (incorporated 1999)
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Headquarters</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  <a href="#" style="color: #0645ad; text-decoration: none;">San Francisco,</a>
+                                  California,
+                                  U.S.<sup>[1]</sup>
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Area served</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  570 cities in 70 countries
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Founder</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  <a href="#" style="color: #0645ad; text-decoration: none;">Craig Newmark</a>
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Key people</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  <a href="#" style="color: #0645ad; text-decoration: none;">Jim Buckmaster</a>
+                                  (CEO)
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Services</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  Web communications
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Revenue</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  US$660M<sup style="color: blue;"> [2][needs update]</sup>
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Employees</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  50 (2017)
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>URL</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  <a href="#" style="color: blue; text-decoration: none;">www.craigslist.org</a>
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Advertising</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  None
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Registration</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  <a href="#" style="color: blue; text-decoration: none;">Optional<sup style="color: blue;">[3]</sup></a>
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Launched</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  1995; 31 years ago
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Current status</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  Active
+                                </td>
+                              </tr>
+                              <tr style="font-family: sans-serif; font-size: 14px; line-height: 1.5;">
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top; 
+                                  width: 40%;
+                                ">
+                                  <strong>Written in</strong>
+                                </td>
+                                <td style="
+                                  padding: 4px 8px; 
+                                  vertical-align: top;
+                                ">
+                                  <a href="#" style="color: blue; text-decoration: none;">Perl<sup>[4]</sup></a>
+                                </td>
+                              </tr>
+                    </table>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+                
+                
+              <!-- text img -->
+             
+              <table style="width: 100%;">
+              <tr style="background:#ffffff; padding:20px; align-items: center;">
+                <td>
+                  <h2 id="operations" style="font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif 4', serif; border-bottom:1px solid #a2a9b1; padding-bottom:5px;">
+                    Operations<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                  </h2>
+
+                  <table style="border:1px solid #f5c77f; background:#f8f9fa; margin: 0 auto; width: 100%;">
+                  <tr>
+                    <td style="background:#e2760a; text-align:center; width: 50px;">
+                      <span><img src="img/Ambox_important.svg.png" alt="Warning icon"></span>
+                    </td>
+                    <td style="padding:10px;">
+                    <p><b>This section has multiple issues.</b> Please help <a href="#" style="color: #3366cc; text-decoration: none;">improve it</a> or discuss these issues on the <a href="#" style="color: #3366cc; text-decoration: none;">talk page</a>. <i><a href="#" style="color: #3366cc; text-decoration: none;">(Learn how and when to remove these messages)</a></i></p>
+                        <ul>
+                            <li>This section needs to be <b>updated</b>. <i>(June 2024)</i></li>
+                            <li>The <a href="#" style="color: #3366cc; text-decoration: none;">neutrality</a> of this section is <a href="#" style="color: #3366cc; text-decoration: none;">disputed</a>. <i>(June 2024)</i></li>
+                        </ul>
+                    </td>
+                  </tr>
+                  </table>
+                  <br>
+                  <!-- CONTENT 2 COLUMN -->
+                  <table style="width: 100%;">
+                      <tr>
+                        <!-- LEFT CONTENT -->
+                        <td style="width: 70%; vertical-align: top; padding-right: 20px; font-family: sans-serif;">
+
+                        <p>
+                        Currently, the site experiences 142.7M global monthly visitors, as well as 339k global monthly app downloads.[17] In terms of global rank for internet traffic, Craigslist sits at #106.[18] The majority of users are between the age of 45 and 54, and are from the United States.[19]
+                        </p>
+
+                        <p>
+                        Back in 2009, the site received more than 2 million new job listings each month, making it one of the top job boards in the world.[20][21] The 23 largest U.S. cities listed on the Craigslist home page collectively receive more than 300,000 postings per day just in the "for sale" and "housing" sections as of October 2011.[22] The classified advertisements range from traditional buy/sell ads and community announcements to personal ads.
+                        </p>
+
+                        <p>
+                        In 2009, Craigslist operated with a staff of 28 people.[23] By 2019 this number grew to 50 people. In that year alone the company made more than $1 billion in revenue, while charging only ca.5 US$ for most ads (the exact price depends on the type of ad and service/property location).[24][25]
+                        </p>
+
+                        <p>
+                        Since around 2018, Craigslist has experienced a steady decline in traffic and revenue, with a reported revenue of $302 million in 2025, down from $1.04 billion in 2018. Some analysts have attributed this decline to increased competition from similar services such as Facebook Marketplace, OfferUp, and Mercari.[26]
+                        </p>
+
+                        </td>
+
+                        <!-- RIGHT SIDEBAR IMAGE -->
+                        <td style="width: 30%; vertical-align: top;">
+                          <table style="border:1px solid #a2a9b1; background:#f8f9fa; width: 100%;">
+                            <tr>
+                              <td style="text-align:center; padding:10px;">
+                                <img src="img/three.png" alt="Craigslist headquarters" style="width: 100%;">
+                                <p style="font-size:13px; text-align:left;">
+                                Craigslist headquarters in the Inner Sunset District of San Francisco prior to 2010
+                                </p>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                 <!-- //text img -->
+                <!-- Financials and ownership -->
+                <tr>
+                  <td style="margin: 0 auto;">
+                    <h3 id="financials" style="font-family: sans-serif; font-size: 19.2px; padding-bottom:5px;">
+                      Financials and ownership<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h3>
+                     <p> In December 2006, at the UBS Global Media Conference in New York, Craigslist CEO Jim Buckmaster told Wall Street analysts that Craigslist had little interest in maximizing profit, and instead preferred to help users find cars, apartments, jobs and dates.[27][28]</p>
+                      <p>Craigslist's main source of revenue is paid job ads in select American cities. The company does not formally disclose financial or ownership information. Analysts and commentators have reported varying figures for its annual revenue, ranging from $10 million in 2004, $20 million in 2005, and $25 million in 2006 to possibly $150 million in 2007.[29][30][31] Fortune has described their revenue model as "quasi-socialist", citing their focus on features for users regardless of profitability. Eric Baker of StubHub has described the site as a "potential gold mine of revenue if only it would abandon its communist manifesto."[29]</p>
+                      <p>On August 13, 2004, Newmark announced on his blog that auction giant eBay had purchased a 25% stake in the company from a former employee.[32] Some fans of Craigslist expressed concern that this development would affect the site's longtime non-commercial nature. As of January 2024, there have been no substantive changes to the usefulness or the non-advertising nature of the site; neither banner ads, nor charges for a few services provided to businesses.</p>
+                  </td>
+                </tr>
+                <!-- //Financials and ownership -->
+                 <!-- Content policies -->
+                  <tr>
+                  <td>
+                    <h3 id="content-policies" style="font-family: sans-serif; font-size: 19.2px;">
+                     Content policies<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h3>
+                     <p>As of 2012, mashup sites such as padmapper.com and housingmaps.com were overlaying Craigslist data with Google Maps and adding their own search filters to improve usability. In June 2012, Craigslist changed its terms of service to disallow the practice. In July 2012, Craigslist filed a lawsuit against padmapper.com.[39] Following the shutdown of Padmapper.com, some users complained that the service was useful to them and therefore should have remained intact.[40]</p>    
+                  </td>
+                  </tr>
+                 <!-- //Content policies -->
+                  <!-- App -->
+                <tr>
+                  <td>
+                    <h3 id="app" style="font-family: sans-serif; font-size: 19.2px;">
+                      App<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h3>
+                    <p>In December 2019, Craigslist introduced a platform for iOS and a beta version on Android.[41]</p>
+                  </td>
+                </tr>
+                <!-- //App -->
+                 <!-- Site characteristics -->
+                 <tr>
+                    <td>
+                    <h2 id="site-characteristics" style="font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif 4', serif; border-bottom:1px solid #a2a9b1; padding-bottom:5px;">
+                      Site characteristics<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+                    <p>Craigslist is famous for its repeated refusal to update its website appearance. In 2025 it still features a 1995 "barebones" design, which became its most recognizable feature.[42]</p>
+                    </td>
+                  </tr>
+                  <!-- //Site characteristics -->
+                  <tr>
+                  <td>
+                    <!-- Personals -->
+                    <h3 id="personals" style="font-family: sans-serif; font-size: 19.2px;">
+                     Personals<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h3>
+                    <p>Over the years Craigslist had become a very popular online destination for arranging for dates and sex.[43][44][45][46][47] The personals section allows for postings that are for "strictly platonic", "dating/romance", and "casual encounters".[43][44][46][47]</p>
+                    <p>The site was considered particularly useful by lesbians and gay men seeking to make connections, because of the service's free and open nature and because of the difficulty of otherwise finding each other in more conservative areas.[48]</p>
+                    <p>In 2005, San Francisco Craigslist's men seeking men section was attributed to facilitating sexual encounters and was the second most common correlation to syphilis infections.[48] The company has been pressured by San Francisco Department of Public Health officials, prompting Jim Buckmaster to state that the site has a very small staff and that the public "must police themselves".[48] The site has, however, added links to San Francisco City Clinic and STD forums.[48]</p>
+                    <blockquote>
+                      <p>US Congress just passed HR 1865, 'FOSTA', seeking to subject websites to criminal and civil liability when third parties (users) misuse online personals unlawfully. Any tool or service can be misused. We can't take such risk without jeopardizing all our other services, so we are regretfully taking craigslist personals offline. To the millions of spouses, partners, and couples who met through craigslist, we wish you every happiness!<sup id="cite_ref-49"><a href="#cite_note-49"><span>[</span>49<span>]</span></a></sup></p>
+                    </blockquote>
+                  </td>
+                </tr>
+                <!-- //Personals -->
+                 <!-- Adult services controversy -->
+                <tr>
+                  <td>
+                    <table style="font-family: sans-serif; line-height: 1.6; color: #202122; width: 100%;">
+                      <tr>
+                        <td style="vertical-align: top; padding-right: 20px;">
+                          <h2 id="adult-services" style="border-bottom: 1px solid #a2a9b1; margin-bottom: 0.5em;">Adult services controversy <span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span></h2>                          
+                          <p>Advertisements for "adult" (previously "erotic") services were initially given special treatment, then closed entirely on September 4, 2010, following a controversy over claims by state attorneys general that the advertisements promoted <a href="#" style="text-decoration: none; color: #0645ad;">prostitution</a>.<sup>[50][51]</sup></p>                          
+                          <p>In 2002, a disclaimer was put on the "men seeking men", "casual encounters", "erotic services", and "rants and raves" boards to ensure that those who clicked on these sections were over the age of 18...<sup>[52]</sup></p>                          
+                          <p>On May 13, 2009, Craigslist announced that it would close the <i>erotic services</i> section, replacing it with an <i>adult services</i> section to be reviewed by Craigslist employees.<sup>[53]</sup></p>
+                        </td>
+
+                        <td style="vertical-align: top;">
+                          <table style="border: 1px solid #f6f9fb; background-color: #f8f9fa; padding: 3px; width: 300px; float: right;">
+                            <tr>
+                              <td style="text-align: center; background-color: #fff; border: 1px solid #eceff1;">
+                                <img src="img/fourr.png" alt="Craigslist Screenshot" style="width: 280px;">
+                              </td>
+                            </tr>
+                            <tr>
+                              <td style="padding: 2px; font-size: 13px; line-height: 1.4;">
+                                Craigslist website as it appeared on September 4, 2010, with black censored box in place of <i>Adult Services</i>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td colspan="2">
+                          <p>The adult services section link was still active in countries outside of the U.S.[56] Matt Zimmerman, senior staff attorney for the Electronic Frontier Foundation, said, "Craigslist isn't legally culpable for these posts, but the public pressure has increased and Craigslist is a small company." Brian Carver, attorney and assistant professor at UC Berkeley, said that legal threats could have a chilling effect on online expression. "If you impose liability on Craigslist, YouTube and Facebook for anything their users do, then they're not going to take chances. It would likely result in the takedown of what might otherwise be perfectly legitimate free expression."[57]</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                  <!-- //Adult services controversy -->
+                <!--  Flagging -->
+                <tr>
+                  <td>
+                    <h2 id="flagging" style="font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif 4', serif; padding-bottom:5px;">
+                     Flagging<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+                    <p>Craigslist has a user flagging system to report illegal and inappropriate postings.</p>
+                    <p>Flagging does not require account login or registration, and can be done anonymously by anyone.[72] Postings are subject to automated removal when a certain number of users flag them. The number of flags required for a posting's removal is dynamically variable and remains unknown to all but Craigslist staff.[72] Some users allege that flagging may also occur as acts of vandalism by groups of individuals at different ISPs, but no evidence of this has ever been shown. Flagging can also alert Craigslist staff to blocks of ads requiring manual oversight or removal.[72][better source needed][73]</p>
+                    </td>
+                </tr>
+                <!--  //Flagging -->
+                 <tr>
+                  <td>
+                    <!-- Bartering -->
+                    <h2 id="bartering" style="font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif 4', serif; padding-bottom:5px;">
+                    Bartering<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+                    <p>Craigslist includes a barter option in its "for sale" section. This growing trade economy has been documented on the television program Barter Kings and the blog one red paperclip.[75][76]</p>
+                    </td>
+                </tr>
+                <!--  //Bartering -->
+                  <!-- Criticism -->
+                <tr>
+                  <td>
+                    <h2 id="criticism" style="font-family: 'Linux Libertine', serif; border-bottom:1px solid #a2a9b1; padding-bottom:5px;">
+                     Criticism<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+                    <p>From its earliest days Craigslist faced criticism for allowing illegal/unethical activities and for poor protection of buyers and sellers. Some well-recognized types of illegal activities comprise: counterfeit goods, advanced fee fraud and buyer-seller collusion.[77] In "counterfeit goods" scam, the seller uses a marketplace to sell illegal or counterfeit products, while misrepresenting them as legitimate goods. In "advanced fee fraud" the seller tricks the buyer's into making an unsecured (i.e. not via a credit card or another legitimate escrow service) payment before receiving the product/service.[78] In "buyer-seller collusion" a fraudulent buyer uses the victim's payment information (such as a credit card number) to buy fake goods from a colluding fake seller, thus getting the money from the victim and evading the traditional credit card safeguard practices</p>
+                    <p>In its defense Craigslist successfully used Section 230 of the US Communications Decency Act (CDA), which states that websites cannot be held liable for the actions of their users. Craigslist also successfully challenged a 2017 FOSTA amendment to the CDA, which created an exception allowing legal actions against a platform, if its users violate federal sex-trafficking laws (see Dart v. Craigslist, Inc.).</p>
+                    </td>
+                </tr>
+                <!--  //Criticism -->
+                  <!-- Nonprofit foundation -->
+                <tr>
+                  <td>
+                    <h2 id="nonprofit" style="font-family: 'Linux Libertine', serif; border-bottom:1px solid #a2a9b1; padding-bottom:5px;">
+                     Nonprofit foundation<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+                    <p>In 2001, the company started the Craigslist Foundation,[84] a § 501(c)(3) nonprofit organization that offered free and low-cost events and online resources to promote community building at all levels. It accepted charitable donations, and rather than directly funding organizations, it produced "face-to-face events and offers online resources to help grassroots organizations get off the ground and contribute real value to the community"</p>
+                    <p>In 2012, the Craigslist Foundation closed, with charity work moving to support other charitable funds.[85]</p>
+                    </td>
+                </tr>
+                <!-- ///Nonprofit foundation -->
+                 <!-- In popular culture -->
+                <tr>
+                  <td>
+                    <h2 id="popular-culture" style="font-family: 'Linux Libertine', serif; border-bottom:1px solid #a2a9b1; padding-bottom:5px;">
+                     In popular culture<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="font-family: sans-serif; font-size: 14px; line-height: 1.6; color: #202122;">                      
+                    <h3 id="films" style="font-weight: bold; font-size: 1.5em;">Films <span style="font-size: small; font-weight: normal;">[<a href="#" style="color: #0645ad; text-decoration: none;">edit</a>]</span></h3>
+                    
+                    <ul style="list-style-type: disc; margin-left: 25px;">
+                      <li style="margin-bottom: 8px;">
+                        <i><a href="#" style="color: #0645ad; text-decoration: none;">24 Hours on Craigslist</a></i> (2005), an American feature-length documentary...
+                      </li>
+                      <li style="margin-bottom: 8px;">
+                        <i><a href="#" style="color: #0645ad; text-decoration: none;">Due Date</a></i> shows one of the lead characters, Ethan (Zach Galifianakis), buying marijuana...
+                      </li>
+                      <li style="margin-bottom: 8px;">
+                        <i><a href="#" style="color: #0645ad; text-decoration: none;">The Craigslist Killer</a></i> (January 3, 2011),[86] a Lifetime made-for-TV movie featuring the story of Philip Markoff, who was accused of robbing and/or murdering several prostitutes he met through Craigslist's adult services section.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <!-- //In popular culture -->
+                 <!-- See also -->
+                <tr>
+                  <td>
+                    <h2 id="see-also" style="font-family: 'Linux Libertine', serif; border-bottom:1px solid #a2a9b1; padding-bottom:5px;">
+                    See also<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+                    <ul>
+                      <li><a href="#" style="color: #0645ad;">List of online marketplaces</a></li>
+                    </ul>
+                    </td>
+                </tr>
+                  <!-- //See also -->
+                  <!-- References -->
+
+                 <tr>
+                  <td>                    
+                       <h2 id="references" style="font-family: 'Linux Libertine', serif; border-bottom:1px solid #a2a9b1; padding-bottom:5px;">
+                        References<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                        </h2>                                      
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <table style="width:100%; font-family: sans-serif; font-size: 13px; line-height: 1.5;">
+                      <tr>
+                        <td style="vertical-align: top; width: 50%; padding-right: 20px;">
+                          <table style="width: 100%;">
+                            <tr>
+                              <td style="vertical-align: top; padding-right: 5px;">1.</td>
+                              <td style="vertical-align: top; padding-bottom: 10px;">
+                                ^ "<a href="#" style="color: #0645ad; text-decoration: none;">craigslist – Company Overview</a>". Hoover's. Archived from the original on January 12, 2015.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td style="vertical-align: top; padding-right: 5px;">2.</td>
+                              <td style="vertical-align: top; padding-bottom: 10px;">
+                                ^ Yltaevae, L. (November 30, 2022). "<a href="#" style="color: #0645ad; text-decoration: none;">Annual revenue of classified website Craigslist from 2018 to 2021</a>". <i>statista</i>.
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <td style="vertical-align: top; width: 50%;">
+                          <table style="width: 100%;">
+                            <tr>
+                              <td style="vertical-align: top; padding-right: 5px;">51.</td>
+                              <td style="vertical-align: top; padding-bottom: 10px;">
+                                ^ Miller, Claire Cain (September 4, 2010). "<a href="#" style="color: #0645ad; text-decoration: none;">Craigslist Blocks Access to 'Adult Services' Pages</a>". <i>The New York Times</i>.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td style="vertical-align: top; padding-right: 5px;">52.</td>
+                              <td style="vertical-align: top; padding-bottom: 10px;">
+                                ^ "<a href="#" style="color: #0645ad; text-decoration: none;">Warning: men seeking men—Craigslist posts disclaimer for gay male personals</a>". <i>Southern Voice</i>.
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                  <!-- //References -->
+                   <!-- Further reading -->
+                <tr>
+                  <td>
+                    <h2 id="further-reading" style="font-family: 'Linux Libertine', serif; border-bottom:1px solid #a2a9b1; padding-bottom:5px;">
+                    Further reading<span style="font-size: small; font-weight: normal;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+                    <ul>
+                      <li>Gale Directory of Company Histories,<a href="#" style="color: #0645ad;"> "craigslist" (2007)</a></li>
+                      <li>Newman, Lily Hay (January 30, 2015).<a href="#" style="color: #0645ad;"> "Police Stations Increasingly Offer Safe Haven for Craigslist Transactions"</a></li>
+                      <li>Wolf, Gary (August 24, 2009). <a href="#" style="color: #0645ad;"> "Why Craigslist Is Such a Mess". Wired. Archived from the original on August 27, 2009.</a></li>
+                    </ul>
+                    </td>
+                </tr>
+                <!-- //Further reading -->
+                 <!-- External links -->
+                <tr>
+                  <td style="padding-top: 10px; vertical-align: top;">
+                    <h2 id="external-links" style="font-family: 'Linux Libertine', Georgia, Times, serif; border-bottom: 1px solid #a2a9b1; padding-bottom: 5px; margin-top: 0;">
+                      External links <span style="font-size: small; font-weight: normal; margin-left: 5px;">[<a href="#" style="text-decoration: none; color: #0645ad;">edit</a>]</span>
+                    </h2>
+
+                    <table style="width: 100%;">
+                      <tr>
+                        <td style="vertical-align: top;">
+                          <ul style="list-style-type: disc; margin-left: 25px; line-height: 1.6; font-family: sans-serif; font-size: 14px;">
+                            <li style="margin-bottom: 5px;"><a href="#" style="color: #0645ad; text-decoration: none;">Official website</a></li>
+                            <li style="margin-bottom: 5px;"><a href="#" style="color: #0645ad; text-decoration: none;">Company blog</a></li>
+                            <li style="margin-bottom: 5px;"><a href="#" style="color: #0645ad; text-decoration: none;">Craigslist Foundation</a></li>
+                          </ul>
+                        </td>
+
+                        <td style="vertical-align: top; text-align: right; width: 260px;">
+                          <table style="border: 1px solid #a2a9b1; background-color: #f8f9fa; padding: 5px; font-size: 12px; font-family: sans-serif; width: 250px;">
+                            <tr>
+                              <td style="width: 40px; text-align: center;">
+                                <img src="img/Commons-logo.svg.png" alt="Commons logo" style="width: 30px;">
+                              </td>
+                              <td style="line-height: 1.3;">
+                                Wikimedia Commons has media related to <i><b><a href="#" style="color: #0645ad; text-decoration: none;">Craigslist</a></b></i>.
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- //External links -->
+              
+                <tr>
+                  <td style="padding-top: 20px;">
+                    <table style="width: 100%; font-family: sans-serif; font-size: 13px; text-align: center;">
+                      <tr style="background-color: #f0e6ff; border: 1px solid #a2a9b1; margin: 2px;">
+                        <td style="border: 5px solid #fff; padding: 10px;">
+                          <table style="width: 100%;">
+                            <tr>
+                              <td style="width: 10%; text-align: left; font-size: 20px; color: #0645ad;">V <b>·</b> T <b>·</b> E</td>
+                              <td style="text-align: center;"><b><a href="#" style="text-decoration: none; color:  #0645ad;">Sharing economy</a></b></td>
+                              <td style="width: 10%; text-align: right;">[<a href="#" style="text-decoration: none; color: #0645ad;">show</a>]</td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                      <tr style="background-color:  #f0e6ff;">
+                        <td style="border: 5px solid #fff; padding: 10px;">
+                          <table style="width: 100%;">
+                            <tr>
+                              <td style="width: 10%;"></td>
+                              <td style="text-align: center;"><b><a href="#" style="text-decoration: none; color: #0645ad;">Authority control databases</a></b> <span style="color: #0645ad;">✎</span></td>
+                              <td style="width: 10%; text-align: right;">[<a href="#" style="text-decoration: none; color: #0645ad;">show</a>]</td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding-top: 15px;">
+                    <div style="border: 1px solid #a2a9b1; background-color: #f8f9fa; padding: 10px; font-family: sans-serif; font-size: 13px; line-height: 1.8;">
+                      <b><a href="#" style="text-decoration: none; color: #0645ad;">Categories</a></b>: 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">Craigslist</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">1995 establishments in California</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">2004 mergers and acquisitions</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">American companies established in 1995</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">Classified advertising websites</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">Internet forums</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">Internet properties established in 1995</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">Marketing companies established in 1995</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">Online marketplaces of the United States</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">Retail companies established in 1995</a> | 
+                      <a href="#" style="text-decoration: none; color: #0645ad;">Privately held companies based in San Francisco</a>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+          
+          </td>
+          <!-- Right sidebar -->
+          <td style="width: 15%; vertical-align: top; position: relative;">
+          <div class="right_bar" style="position: absolute; top: 0; right: 0; width: 200px;">
+            <table style="width: 100%; border-collapse: collapse; font-family: sans-serif; font-size: 14px;">
+              <tr>
+                <td style="padding: 15px 15px 5px 15px">
+                  <strong style="font-size: 16px; color: #000;">Appearance</strong>
+                  <span style="background: #eaecf0; padding: 2px 8px; font-size: 12px; margin-left: 10px; border-radius: 2px; cursor: pointer; color: #202122;">hide</span>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding: 0 15px"><hr style="border: 0; border-top: 1px solid #a2a9b1"></td>
+              </tr>
+
+              <tr><td class="section-title">Text</td></tr>
+              <tr>
+                <td>
+                  <label class="radio-label"><input type="radio" name="text" class="blue-radio"> Small</label>
+                  <label class="radio-label"><input type="radio" name="text" class="blue-radio" checked> Standard</label>
+                  <label class="radio-label"><input type="radio" name="text" class="blue-radio"> Large</label>
+                </td>
+              </tr>
+
+              <tr><td style="padding: 0 15px"><hr style="border: 0; border-top: 1px solid #a2a9b1"></td></tr>
+
+              <tr><td class="section-title">Width</td></tr>
+              <tr>
+                <td>
+                  <label class="radio-label"><input type="radio" name="width" class="blue-radio" checked> Standard</label>
+                  <label class="radio-label"><input type="radio" name="width" class="blue-radio"> Wide</label>
+                </td>
+              </tr>
+
+              <tr><td style="padding: 0 15px"><hr style="border: 0; border-top: 1px solid #a2a9b1"></td></tr>
+
+              <tr><td class="section-title">Color (beta)</td></tr>
+              <tr>
+                <td>
+                  <label class="radio-label"><input type="radio" name="color" class="blue-radio"> Automatic</label>
+                  <label class="radio-label"><input type="radio" name="color" class="blue-radio" checked> Light</label>
+                  <label class="radio-label"><input type="radio" name="color" class="blue-radio"> Dark</label>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </td>
+        </tr>
+      </table>
+      
+      <footer style="padding-top: 50px;">
+        <table style="border-top: 1px solid #a2a9b1; padding-top: 20px; width: 100%;">
+          <tr>
+            <td style="vertical-align: top;">
+              <table style="font-family: sans-serif; font-size: 12px; color: #202122; line-height: 1.6; width: 100%;">
+                <tr>
+                  <td style="vertical-align: top;">
+                    <p style="margin: 0 0 10px 0;">This page was last edited on 3 February 2026, at 03:16 (UTC).</p>
+                    <p style="margin: 0 0 15px 0;">
+                      Text is available under the <a href="#" style="color: #3366cc; text-decoration: none;">Creative Commons Attribution-ShareAlike 4.0 License</a>; 
+                      additional terms may apply. By using this site, you agree to the <a href="#" style="color: #3366cc; text-decoration: none;">Terms of Use</a> 
+                      and <a href="#" style="color: #3366cc; text-decoration: none;">Privacy Policy</a>. Wikipedia® is a registered trademark of the 
+                      <a href="#" style="color: #3366cc; text-decoration: none;">Wikimedia Foundation, Inc.</a>, a non-profit organization.
+                    </p>
+
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap;">
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Privacy policy</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">About Wikipedia</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Disclaimers</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Contact Wikipedia</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Legal &amp; safety contacts</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Code of Conduct</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Developers</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Statistics</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Cookie statement</a></li>
+                      <li style="margin-right: 15px;"><a href="#" style="color: #3366cc; text-decoration: none;">Mobile view</a></li>
+                    </ul>
+                  </td>
+                  <td style="width: 200px; padding-bottom: 0px; vertical-align: bottom; text-align: right;display: flex;">
+                    <a href="#"><img src="img/seven.png" alt="Wikimedia Foundation" style="width: 88px; border: 1px solid #c8ccd1; margin-bottom: 5px;padding: 7px;margin-right: 7px;"></a>
+                    <a href="#"><img src="img/ten.png" alt="Powered by MediaWiki" style="width: 88px; border: 1px solid #c8ccd1;padding:5px;"></a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </footer>
+   </div>
+      </table>
+    </div>
+  </body>
+</html>
